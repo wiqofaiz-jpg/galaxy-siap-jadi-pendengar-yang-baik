@@ -1,1 +1,0 @@
-# galaxy-siap-jadi-pendengar-yang-baik
